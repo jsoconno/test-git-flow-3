@@ -5,7 +5,20 @@
       "label": "Resource Group",
       "subtitle": "rg-terraform-example",
       "icon": "/icons/azure/management/resource-group.png"
+    },
+    {
+      "id": "kv",
+      "label": "Key Vault",
+      "subtitle": "kv-terraform-example",
+      "icon": "/icons/azure/security/key-vault.png"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "id": "rg-contains-kv",
+      "source": "rg",
+      "target": "kv",
+      "label": "contains"
+    }
+  ]
 }
