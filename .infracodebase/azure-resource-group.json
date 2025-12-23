@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    {
+      "id": "rg",
+      "label": "Resource Group",
+      "subtitle": "rg-terraform-example",
+      "icon": "/icons/azure/management/resource-group.png"
+    }
+  ],
+  "edges": []
+}
